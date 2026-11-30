@@ -1,0 +1,16 @@
+📦 Destaques da semana — novos plugins no Moodle (23 a 29 de nov)
+
+Lançamentos do Plugin Directory que chamaram minha atenção nesta semana:
+
+🤖 Course Assistant — assistente de IA para prazos, notas e atividades
+🎨 CompassFont — define fonte, tamanho e cor padronizados no curso
+📊 Advanced export of responses — exporta respostas com filtros e campos
+🔗 Broken Link Scanner, Including SCORMs — verifica links quebrados SCORM
+✍️ TipTap editor — editor rico com formatação avançada e colaboração
+🗣️ AI Dialogue — tutor de IA para avaliação oral com relatório
+🩺 Completion Doctor — mostra por que aluno não concluiu o curso
+
+Todos gratuitos. Os detalhes de cada um estão no post 👇
+https://jeanlucio.github.io/blog/destaques-semana-2026-11-30/
+
+#Moodle #MoodlePlugins #EdTech #Elearning #Education #LMS
