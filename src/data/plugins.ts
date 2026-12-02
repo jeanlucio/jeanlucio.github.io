@@ -20,8 +20,8 @@ export const playerGames: PluginData[] = [
     name: 'PlayerHUD',
     description:
       'Bloco de gamificação completo para Moodle. Oferece XP, níveis personalizáveis, sistema de conquistas, ranking, missões, histórico de atividades e um assistente de IA integrado (Gemini/Groq) para sugestões pedagógicas.',
-    version: '1.12.0',
-    updatedDate: '2026-11-20T10:28:34Z',
+    version: '1.13.0',
+    updatedDate: '2026-11-30T18:33:05Z',
     tags: ['Bloco', 'Gamificação', 'XP', 'Conquistas', 'IA', 'Ranking'],
     githubUrl: 'https://github.com/jeanlucio/moodle-block_playerhud',
     moodleUrl: 'https://moodle.org/plugins/block_playerhud',
@@ -98,8 +98,8 @@ export const playerGames: PluginData[] = [
     name: 'PlayerPuzzle',
     description:
       'RPG Match-3 por turnos: os alunos combinam peças num tabuleiro 8×8 para enfrentar um oponente controlado pelo computador e respondem questões para desferir ataques críticos. Partida Única ou Campanha, loja de equipamentos, geração de questões por IA e integração com o PlayerHUD.',
-    version: '1.0.0',
-    updatedDate: '2026-11-20T21:58:58Z',
+    version: '1.0.1',
+    updatedDate: '2026-12-01T14:07:00Z',
     tags: ['Atividade', 'Match-3', 'RPG', 'Banco de Questões', 'IA'],
     githubUrl: 'https://github.com/jeanlucio/moodle-mod_playerpuzzle',
     moodleUrl: 'https://marketplace.moodle.com/plugins/mod_playerpuzzle',
@@ -221,8 +221,8 @@ export const teacherTools: PluginData[] = [
     name: 'AI Hub',
     description:
       'Plugin local (BYOK broker) que centraliza chaves de API de IA (Gemini, Groq, OpenAI). Permite que a instituição configure chaves globais ou usuários tragam as suas, facilitando a geração de texto por outros plugins com proteção SSRF e relatórios de uso.',
-    version: '1.4.0',
-    updatedDate: '2026-10-20T19:49:39Z',
+    version: '1.5.0',
+    updatedDate: '2026-11-30T18:24:41Z',
     tags: ['Local', 'IA', 'BYOK', 'API', 'Gestão'],
     githubUrl: 'https://github.com/jeanlucio/moodle-local_aihub',
     moodleUrl: 'https://moodle.org/plugins/local_aihub',
