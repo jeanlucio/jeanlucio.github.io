@@ -1,0 +1,16 @@
+📦 Destaques da semana — novos plugins no Moodle (30 nov a 6 dez)
+
+Lançamentos do Plugin Directory que chamaram minha atenção nesta semana:
+
+🏫 Classroom Toolbox — Centraliza roda de nomes, cronômetro, placar e mais
+👥 Balanced Group Maker — Cria grupos equilibrados por médias e categorias
+🤖 Avalis - AI Formative Assessment & Tutoring — Oferece avaliação formativa e tutoria com IA
+⚙️ Configuration as Code — Define configurações do Moodle em arquivos versionados
+📋 Course compliance center — Verifica conformidade de cursos e gera relatórios
+✅ Mark Complete Gate for H5P — Exige conclusão e aprovação de H5P para marcar como feito
+🔒 Submission data protection check — Adiciona campo para indicar dados pessoais nas entregas
+
+Todos gratuitos. Os detalhes de cada um estão no post 👇
+https://jeanlucio.github.io/blog/destaques-semana-2026-12-07/
+
+#Moodle #MoodlePlugins #EdTech #Elearning #Education #LMS
