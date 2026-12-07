@@ -57,8 +57,8 @@ A forma mais simples de começar é instalando o **PlayerHUD**. Ele já vem com 
 
 1. Instale o plugin no Moodle
 2. Adicione o bloco ao seu curso
-3. Configure os multiplicadores de XP por tipo de atividade
-4. Crie 3 ou 4 conquistas simples para os primeiros marcos
+3. Crie alguns itens com XP e espalhe-os pelas atividades do curso
+4. Crie 3 ou 4 missões simples para os primeiros marcos
 
 Não tente configurar tudo de uma vez. Comece simples, observe como os alunos reagem e ajuste.
 
