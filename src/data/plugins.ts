@@ -20,8 +20,8 @@ export const playerGames: PluginData[] = [
     name: 'PlayerHUD',
     description:
       'Bloco de gamificação completo para Moodle. Oferece XP, níveis personalizáveis, sistema de conquistas, ranking, missões, histórico de atividades e um assistente de IA integrado (Gemini/Groq) para sugestões pedagógicas.',
-    version: '1.15.0',
-    updatedDate: '2026-12-08T01:29:56Z',
+    version: '1.16.0',
+    updatedDate: '2026-12-09T14:50:01Z',
     tags: ['Bloco', 'Gamificação', 'XP', 'Conquistas', 'IA', 'Ranking'],
     githubUrl: 'https://github.com/jeanlucio/moodle-block_playerhud',
     moodleUrl: 'https://moodle.org/plugins/block_playerhud',
@@ -72,8 +72,8 @@ export const playerGames: PluginData[] = [
     name: 'PlayerWords',
     description:
       'Atividade de jogo de palavras (estilo Wordle) que desafia os alunos a adivinhar termos do vocabulário do curso. Suporta pistas geradas por IA e conecta-se ao XP do PlayerHUD.',
-    version: '1.0.9',
-    updatedDate: '2026-11-12T22:24:52Z',
+    version: '1.1.0',
+    updatedDate: '2026-12-09T13:58:13Z',
     tags: ['Atividade', 'Vocabulário', 'Jogo de Palavras', 'IA'],
     githubUrl: 'https://github.com/jeanlucio/moodle-mod_playerwords',
     moodleUrl: 'https://marketplace.moodle.com/plugins/mod_playerwords',
@@ -85,8 +85,8 @@ export const playerGames: PluginData[] = [
     name: 'PlayerCross',
     description:
       'Atividade de palavras cruzadas impulsionada pelo conteúdo do curso. As pistas são geradas a partir do glossário ou via IA, e os alunos resolvem a frase misteriosa preenchendo a grade.',
-    version: '1.0.9',
-    updatedDate: '2026-11-12T22:24:54Z',
+    version: '1.1.0',
+    updatedDate: '2026-12-09T13:58:31Z',
     tags: ['Atividade', 'Palavras Cruzadas', 'IA', 'Vocabulário'],
     githubUrl: 'https://github.com/jeanlucio/moodle-mod_playercross',
     moodleUrl: 'https://marketplace.moodle.com/plugins/mod_playercross',
@@ -98,8 +98,8 @@ export const playerGames: PluginData[] = [
     name: 'PlayerPuzzle',
     description:
       'RPG Match-3 por turnos: os alunos combinam peças num tabuleiro 8×8 para enfrentar um oponente controlado pelo computador e respondem questões para desferir ataques críticos. Partida Única ou Campanha, loja de equipamentos, geração de questões por IA e integração com o PlayerHUD.',
-    version: '1.0.2',
-    updatedDate: '2026-12-08T11:50:17Z',
+    version: '1.1.0',
+    updatedDate: '2026-12-09T13:59:03Z',
     tags: ['Atividade', 'Match-3', 'RPG', 'Banco de Questões', 'IA'],
     githubUrl: 'https://github.com/jeanlucio/moodle-mod_playerpuzzle',
     moodleUrl: 'https://marketplace.moodle.com/plugins/mod_playerpuzzle',
