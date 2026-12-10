@@ -59,8 +59,8 @@ export const playerGames: PluginData[] = [
     name: 'PlayerGroup',
     description:
       'Plugin de atividade para grupos gamificados no Moodle. Crie equipes com XP coletivo, missões colaborativas e ranking entre times. Integra com o PlayerHUD para uma experiência gamificada completa.',
-    version: '1.5.0',
-    updatedDate: '2026-10-19T19:40:37Z',
+    version: '1.5.1',
+    updatedDate: '2026-12-10T00:13:34Z',
     tags: ['Atividade', 'Grupos', 'Colaboração', 'Gamificação'],
     githubUrl: 'https://github.com/jeanlucio/moodle-mod_playergroup',
     moodleUrl: 'https://moodle.org/plugins/mod_playergroup',
@@ -127,8 +127,8 @@ export const studioLms: PluginData[] = [
     name: 'StudioLMS Course Builder',
     description:
       'Um assistente de IA que trabalha de dentro de um curso já existente: preenche-o com seções, páginas ricas, questionários, fóruns, tarefas e glossários, e estiliza em blocos do Studio uma página que você já escreveu, numa cópia oculta, sem reescrever o seu texto.',
-    version: '1.0.1',
-    updatedDate: '2026-11-21T17:35:51Z',
+    version: '1.1.0',
+    updatedDate: '2026-12-09T18:52:02Z',
     tags: ['Local', 'IA', 'Construtor de curso', 'Estilização'],
     githubUrl: 'https://github.com/jeanlucio/moodle-local_studiolms',
     moodleUrl: 'https://marketplace.moodle.com/plugins/local_studiolms',
@@ -182,8 +182,8 @@ export const teacherTools: PluginData[] = [
     name: 'Penalidade por Atraso',
     description:
       'Plugin local que aplica penalidades progressivas por atraso em atividades avaliativas do Moodle. Funciona com Assignment, Quiz, Fórum, SCORM e outros módulos que registram nota no livro de notas.',
-    version: '1.5.2',
-    updatedDate: '2026-11-16T12:14:15Z',
+    version: '1.5.3',
+    updatedDate: '2026-12-10T11:48:16Z',
     tags: ['Local', 'Avaliação', 'Prazos', 'Notas', 'Relatórios'],
     githubUrl: 'https://github.com/jeanlucio/moodle-local_latepenalty',
     moodleUrl: 'https://moodle.org/plugins/local_latepenalty',
