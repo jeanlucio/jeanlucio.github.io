@@ -1,0 +1,16 @@
+📦 Destaques da semana — novos plugins no Moodle (7 a 13 de dez)
+
+Lançamentos do Plugin Directory que chamaram minha atenção nesta semana:
+
+📊 LearnMetrics - Time Tracking and Learning Analytics Dashboard — Mede e exibe o tempo real de estudo e métricas de aprendizagem.
+🎙️ Lumen10 VoiceAccess — Permite controlar e navegar pelo Moodle usando comandos de voz.
+📅 Relative due dates — Ajusta prazos de entrega com base na data de matrícula do aluno.
+⏱️ Tresipunt Planning — Exibe o tempo estimado de dedicação para atividades e cursos.
+🗄️ DBLab Viewer — Executa SQLite no navegador para testar consultas e ver diagramas.
+🗂️ QuickCards — Cria flashcards com repetição espaçada para memorização de temas.
+🤖 AI use declaration for assignments — Adiciona campo para alunos declararem o uso de IA nas tarefas.
+
+Pagos: AI use declaration for assignments. Os demais são gratuitos. Os detalhes de cada um estão no post 👇
+https://jeanlucio.github.io/blog/destaques-semana-2026-12-14/
+
+#Moodle #MoodlePlugins #EdTech #Elearning #Education #LMS
