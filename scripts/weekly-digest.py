@@ -547,7 +547,7 @@ def git_commit_push(post_path: Path, slug: str) -> None:
     # schedule), so rebase onto it before pushing or the push is rejected with
     # "fetch first" and the digest never reaches the blog.
     subprocess.run(['git', 'fetch', 'origin', 'main'], cwd=SITE_REPO, check=True)
-    subprocess.run(['git', 'rebase', 'origin/main'], cwd=SITE_REPO, check=True)
+    subprocess.run(['git', 'rebase', '--autostash', 'origin/main'], cwd=SITE_REPO, check=True)
     subprocess.run(['git', 'push'], cwd=SITE_REPO, check=True)
 
 
