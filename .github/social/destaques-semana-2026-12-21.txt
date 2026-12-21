@@ -1,0 +1,16 @@
+📦 Destaques da semana — novos plugins no Moodle (14 a 20 de dez)
+
+Lançamentos do Moodle Marketplace que chamaram minha atenção nesta semana:
+
+📊 Matomo Site Kit — Estatísticas de uso e engajamento no Moodle.
+🤖 Pluginia Connect – MCP server for AI assistants — Integra IA (Claude, ChatGPT, Copilot) ao Moodle.
+⏰ Reminder Studio — Lembretes automáticos de tarefas e prazos.
+🎨 Collaboration Whiteboard — Lousa virtual para desenho e ideias em tempo real.
+🛠️ Config Keeper — Exporta, versiona e restaura configurações do site.
+📚 AI Course Builder — Cria cursos automaticamente a partir de descrições.
+✅ Audit & Enhance — Audita saúde, segurança e desempenho do Moodle.
+
+Pagos: AI Course Builder. Os demais são gratuitos. Os detalhes de cada um estão no post 👇
+https://jeanlucio.github.io/blog/destaques-semana-2026-12-21/
+
+#Moodle #MoodlePlugins #EdTech #Elearning #Education #LMS
