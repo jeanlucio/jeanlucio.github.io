@@ -9,6 +9,7 @@ import json
 import re
 import subprocess
 import sys
+import time
 import datetime
 import urllib.error
 import urllib.request
@@ -23,6 +24,11 @@ SOCIAL_DIR   = SITE_REPO / '.github' / 'social'
 SITE_URL     = 'https://jeanlucio.github.io'
 
 TOP_N        = 7   # Máximo de plugins destacados no post
+SUMMARY_MAX  = 220   # Caracteres do resumo de cada plugin enviados à IA
+PROMPT_MAX   = 20000 # Acima disso, os plugins passam por uma pré-seleção em lotes
+BATCH_SIZE   = 25    # Plugins por lote na pré-seleção
+BATCH_PAUSE  = 20    # Segundos entre chamadas, por causa dos limites por minuto
+BATCH_PICKS  = 3     # Finalistas por lote
 
 
 # ---------------------------------------------------------------------------
@@ -74,7 +80,7 @@ def http_post(url: str, headers: dict, body: dict) -> dict:
     req = urllib.request.Request(
         url,
         data=data,
-        headers={**headers, 'Content-Type': 'application/json'},
+        headers={'User-Agent': 'weekly-digest/1.0', **headers, 'Content-Type': 'application/json'},
     )
     with urllib.request.urlopen(req, timeout=60) as resp:
         return json.loads(resp.read())
@@ -146,7 +152,7 @@ def ai_worth_publishing(plugins: list[dict], env: dict) -> tuple[bool, str]:
         for p in plugins
     )
     prompt = (
-        f'Há apenas {len(plugins)} plugin(s) novo(s) no Moodle Plugin Directory esta semana:\n\n'
+        f'Há apenas {len(plugins)} plugin(s) novo(s) no Moodle Marketplace esta semana:\n\n'
         f'{plugin_list}\n\n'
         'Como especialista em Moodle, avalie: existe pelo menos um plugin aqui que seja '
         'suficientemente relevante ou inovador para justificar um post de blog para '
@@ -182,18 +188,66 @@ def price_label(plugin: dict) -> str:
     return 'preço não identificado'
 
 
+def short_summary(text: str, limit: int = SUMMARY_MAX) -> str:
+    text = ' '.join(text.split())
+    if len(text) <= limit:
+        return text
+    return text[:limit].rsplit(' ', 1)[0].rstrip(' ,;:.') + '…'
+
+
+def preselect_plugins(plugins: list[dict], env: dict) -> list[dict]:
+    """Narrow a long list down in batches so each AI call stays small.
+
+    Returns the original list when it already fits in one prompt. A batch that
+    fails keeps all of its plugins, so nothing is silently dropped.
+    """
+    if len(build_digest_prompt(plugins, '')) <= PROMPT_MAX:
+        return plugins
+    finalists: list[dict] = []
+    for start in range(0, len(plugins), BATCH_SIZE):
+        if start:
+            time.sleep(BATCH_PAUSE)  # respeita o limite de tokens por minuto dos planos gratuitos
+        batch = plugins[start:start + BATCH_SIZE]
+        lines = '\n'.join(
+            f'- `{p["component"]}` {p["name"]} ({p["tipo"]}): {short_summary(p["summary"])}'
+            for p in batch
+        )
+        prompt = (
+            'Você é um educador especialista em Moodle. Dos plugins abaixo, escolha até '
+            f'{BATCH_PICKS} mais interessantes para professores, coordenadores e administradores '
+            '(pedagogia, produtividade, acessibilidade ou novidade técnica relevante). '
+            'Ignore nichos muito específicos ou redundantes com o core.\n'
+            'Responda APENAS com os códigos dos componentes escolhidos, um por linha, '
+            'exatamente como aparecem entre crases. Sem explicações.\n\n' + lines
+        )
+        valid = {p['component'] for p in batch}
+        try:
+            answer = call_ai(prompt, env)
+            chosen = [c for c in re.findall(r'[a-z0-9]+_[a-z0-9_]+', answer) if c in valid]
+            picked = [p for p in batch if p['component'] in dict.fromkeys(chosen)]
+            if not picked:
+                raise ValueError('nenhum componente válido na resposta')
+            finalists.extend(picked[:BATCH_PICKS])
+            print(f'  Lote {start // BATCH_SIZE + 1}: {len(picked[:BATCH_PICKS])} finalista(s)')
+        except Exception as exc:
+            print(f'  Lote {start // BATCH_SIZE + 1} falhou ({exc}); mantendo todos os plugins do lote.')
+            finalists.extend(batch)
+    time.sleep(BATCH_PAUSE)
+    return finalists
+
+
 def build_digest_prompt(plugins: list[dict], date_range: str) -> str:
     plugin_list = '\n\n'.join(
         f'{i+1}. **{p["name"]}** (`{p["component"]}`) — {p["tipo"]}\n'
         f'   Preço: {price_label(p)}\n'
-        f'   {p["summary"]}\n'
+        f'   {short_summary(p["summary"])}\n'
         f'   {p["link"]}'
         for i, p in enumerate(plugins)
     )
     n = min(TOP_N, len(plugins))
     return (
         'Você é um educador especialista em Moodle escrevendo para um blog técnico em português brasileiro. '
-        f'Abaixo estão {len(plugins)} plugin(s) lançado(s) esta semana no Moodle Plugin Directory. '
+        f'Abaixo estão {len(plugins)} plugin(s) lançado(s) esta semana no Moodle Marketplace. '
         f'Selecione até {n} que sejam interessantes para professores, coordenadores e administradores de Moodle '
         '(pedagogia, produtividade, acessibilidade ou novidades técnicas relevantes). '
         'Ignore os que sejam muito específicos de nicho, redundantes com o core do Moodle ou sem diferencial claro.\n\n'
@@ -246,7 +300,7 @@ def parse_ai_response(text: str, date_range: str) -> dict:
     return {
         'title': extract('TITULO') or f'Destaques da Semana — {date_range.title()}',
         'description': extract('DESCRICAO') or (
-            f'Novos plugins lançados no Moodle Plugin Directory na semana de {date_range}.'
+            f'Novos plugins lançados no Moodle Marketplace na semana de {date_range}.'
         ),
         'tags': [t.strip() for t in extract('TAGS').split(',') if t.strip()] or [
             'moodle', 'plugins', 'novidades'
@@ -338,7 +392,7 @@ def build_linkedin_text(parsed: dict, selected: list[dict], lines: list[str], po
     closing = f'{price} Os detalhes de cada um estão no post 👇' if price else 'Os detalhes de cada um estão no post 👇'
     return (
         f'📦 {parsed["title"]}\n\n'
-        'Lançamentos do Plugin Directory que chamaram minha atenção nesta semana:\n\n'
+        'Lançamentos do Moodle Marketplace que chamaram minha atenção nesta semana:\n\n'
         + '\n'.join(lines)
         + f'\n\n{closing}\n{post_url}\n\n{LINKEDIN_HASHTAGS}\n'
     )
@@ -543,7 +597,10 @@ def run_preview() -> None:
 
     print(f'Gerando digest da semana de {date_range} com {len(plugins)} plugin(s)...')
     try:
-        raw = call_ai(build_digest_prompt(plugins, date_range), env, validate=is_complete_digest)
+        candidates = preselect_plugins(plugins, env)
+        if len(candidates) != len(plugins):
+            print(f'Pré-seleção: {len(plugins)} -> {len(candidates)} plugin(s).')
+        raw = call_ai(build_digest_prompt(candidates, date_range), env, validate=is_complete_digest)
     except Exception as exc:
         print(f'Falha ao gerar digest: {exc}')
         if token and chat_id:
