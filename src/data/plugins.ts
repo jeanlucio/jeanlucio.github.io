@@ -208,8 +208,8 @@ export const teacherTools: PluginData[] = [
     name: 'Lab Virtual',
     description:
       'Plugin local para criação e manutenção em lote de cursos-laboratório (sandboxes isolados), organizados por turmas, com painel self-service para estudantes escolherem e acessarem seus ambientes sem intervenção do administrador.',
-    version: '1.0.4',
-    updatedDate: '2026-12-03T12:18:20Z',
+    version: '1.1.0',
+    updatedDate: '2026-12-22T11:53:17Z',
     tags: ['Local', 'Laboratório', 'Gestão', 'Sandboxes', 'Self-service'],
     githubUrl: 'https://github.com/jeanlucio/moodle-local_virtuallab',
     moodleUrl: 'https://moodle.org/plugins/local_virtuallab',
