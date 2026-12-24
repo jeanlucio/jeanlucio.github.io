@@ -156,8 +156,8 @@ export const teacherTools: PluginData[] = [
     name: 'Checklist do Professor',
     description:
       'Bloco que ajuda professores a garantir a qualidade do curso antes de os alunos chegarem. Combina detecção automática de problemas de configuração (visibilidade, prazos, atividades sem descrição) com uma lista de tarefas manual totalmente personalizável.',
-    version: '1.3.4',
-    updatedDate: '2026-12-14T19:43:21Z',
+    version: '1.3.5',
+    updatedDate: '2026-12-23T16:07:05Z',
     tags: ['Bloco', 'Qualidade', 'Checklist', 'Coordenação'],
     githubUrl: 'https://github.com/jeanlucio/moodle-block_teacher_checklist',
     moodleUrl: 'https://moodle.org/plugins/block_teacher_checklist',
