@@ -1,0 +1,23 @@
+🚀 "Como o PlayerHUD lida com a LGPD?"
+
+Ouvi essa pergunta no Encontro da Comunidade Moodle no Brasil, em Florianópolis, onde apresentei o plugin no fim de novembro. Eu achava que estava tudo certo. Mesmo assim, resolvi ler a lei e conferir o código ponto por ponto.
+
+Para quem ainda não conhece, o PlayerHUD é um bloco de gamificação para Moodle, Open Source, com XP, níveis, itens, missões e ranking.
+
+Quem responde pelo cumprimento da LGPD é a instituição. Mas o plugin precisa dar a ela os meios para isso, e encontrei pontos a melhorar.
+
+🔐 O que mudou?
+
+🏆 O estudante é avisado antes de aparecer para os colegas no ranking, e pode sair com um clique
+🔑 As chaves de IA agora são criptografadas, e a instituição pode bloquear o uso de chaves pessoais
+🤖 Os formulários de IA pedem para não incluir dados pessoais de estudantes
+🗂️ O log de uso da IA tem prazo de retenção configurável
+
+A revisão não parou no PlayerHUD: passei por mais de vinte plugins, entre eles os jogos do ecossistema PlayerGames, o AI Hub, o Report Unlocker e a linha StudioLMS.
+
+Obrigado a quem levantou o assunto no evento. Uma boa pergunta acabou melhorando muito mais do que um plugin.
+
+Conto o que mudou, por que mudou e o que fazer ao atualizar no blog 👇
+https://jeanlucio.github.io/blog/playerhud-lgpd/
+
+#Moodle #MoodlePlugins #LGPD #Privacidade #ProteçãoDeDados #PlayerHUD #PlayerGames #Gamificação #InteligênciaArtificial #OpenSource #EdTech #Elearning #Education #LMS

@@ -1,0 +1,5 @@
+🔐 "Como o PlayerHUD lida com a LGPD?" A pergunta veio do Encontro da Comunidade Moodle e virou uma revisão de privacidade em mais de vinte plugins. Veja o que mudou no ranking e nas chaves de IA:
+
+https://jeanlucio.github.io/blog/playerhud-lgpd/
+
+#Moodle #LGPD
