@@ -1,0 +1,16 @@
+📦 Destaques da semana — novos plugins no Moodle (21 a 27 de dez)
+
+Lançamentos do Moodle Marketplace que chamaram minha atenção nesta semana:
+
+📅 Attendance Journeys session restriction — Libera recursos só após presença confirmada
+📊 Grade combiner — Une notas de várias atividades em um único item
+✏️ Activity overrides — Altera datas, tentativas e notas para grupos ou usuários
+🛡️ RSMAX Shield — Monitora ameaças, gera alertas e recomenda correções
+🔍 Privacy Scanner — Varre o Moodle em busca de dados sensíveis e gera relatórios
+⚡ Turbo Performance Suite — Acelera o Moodle, otimiza cache e balanceia carga em provas
+📋 Hooknot Dashboard — Mostra a próxima atividade ou ação prioritária do usuário
+
+Pagos: RSMAX Shield: Cybersecurity Monitor and Advisor, Privacy Scanner. Os demais são gratuitos. Os detalhes de cada um estão no post 👇
+https://jeanlucio.github.io/blog/destaques-semana-2026-12-28/
+
+#Moodle #MoodlePlugins #EdTech #Elearning #Education #LMS
