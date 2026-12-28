@@ -2,9 +2,12 @@
 title: "PlayerHUD e LGPD: o que mudou depois do Encontro da Comunidade Moodle"
 description: "Um feedback recebido no Encontro da Comunidade Moodle no Brasil virou uma revisão de privacidade no PlayerHUD e em mais de vinte plugins. Veja o que mudou no ranking, nas chaves de IA e no que sai do Moodle."
 pubDate: 2026-12-28
+heroImage: "/images/playerhud-lgpd.jpg"
 category: plugin
 tags: [playerhud, moodle, lgpd, privacidade, gamificação, inteligência-artificial]
 ---
+
+![Ilustração do Huddy, raposa mascote do PlayerHUD, apoiando a pata em um escudo digital translúcido com cadeado, cercado por ícones de troféu com botão de visibilidade, chave dourada protegida em uma bolha, capelo de formatura e nós luminosos de IA](/images/playerhud-lgpd.jpg)
 
 No fim de novembro, apresentei o **PlayerHUD** no **Encontro da Comunidade Moodle no Brasil**, em Florianópolis. Foi uma excelente oportunidade de mostrar o que o plugin faz e ouvir a comunidade. Entre os comentários, um me chamou a atenção: **"Como o PlayerHUD lida com a LGPD?"**
 
