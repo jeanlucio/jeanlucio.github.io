@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (21 a 27 de set)"
 description: "Plugins lançados no diretório do Moodle para cálculos, conteúdo interativo, relatórios, segurança e análise de dados."
 pubDate: 2026-09-28
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [Moodle, plugins, educação, conteúdo interativo, relatórios, segurança, produtividade]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 O diretório de plugins do Moodle recebeu novos lançamentos nesta semana. A seleção abaixo reúne opções para diferentes necessidades de cursos e administração da plataforma.
 

@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (16 a 22 de nov)"
 description: "Plugins para acessibilidade, produtividade docente, avaliação, autenticação, automação administrativa e suporte com IA."
 pubDate: 2026-11-23
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [moodle, plugins, acessibilidade, inteligência artificial, produtividade, avaliação, administração]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Nesta semana, o diretório oficial recebeu 70 novos plugins. A seleção abaixo destaca soluções voltadas à acessibilidade de conteúdos, agilização da correção e do agendamento, autenticação sem senha, automação de fluxos administrativos, avaliação baseada em evidências e assistência pedagógica com IA.
 

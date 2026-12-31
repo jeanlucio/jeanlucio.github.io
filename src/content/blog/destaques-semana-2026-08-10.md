@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (3 a 9 de ago)"
 description: "Conheça dois plugins lançados nesta semana: um para vendas e outro para personalização visual do Moodle."
 pubDate: 2026-08-10
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [Moodle, plugins, comércio eletrônico, tema, personalização]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Nesta semana, dois novos plugins foram disponibilizados no diretório oficial do Moodle. Eles trazem funcionalidades para áreas distintas: um focado em vendas e outro na aparência da plataforma.
 

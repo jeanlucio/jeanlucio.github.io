@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (20 a 26 de jul)"
 description: "Seleção de plugins para comunicação direcionada, análise de feedback, repetição espaçada e gestão de cursos."
 pubDate: 2026-07-27
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [plugins, moodle, novos, educação, tecnologia, destaque da semana]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Nesta semana, entre 20 e 26 de julho, foram publicados 29 novos plugins no diretório do Moodle. A seguir, uma seleção de alguns que podem ser úteis para professores, coordenadores e administradores.
 

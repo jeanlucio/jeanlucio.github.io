@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (5 a 11 de out)"
 description: "Plugins lançados no diretório do Moodle para avaliação, comunicação, vídeo interativo e gestão acadêmica."
 pubDate: 2026-10-12
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [moodle, plugins, educação, avaliação, vídeo interativo, gestão acadêmica, comunicação, acessibilidade]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 A semana trouxe novos plugins ao diretório do Moodle. A seguir, estão reunidas opções para diferentes frentes de uso pedagógico, de comunicação e de gestão acadêmica.
 

@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (26 out a 1 nov)"
 description: "Seleção de plugins para avaliação visual, gravação de tela, gestão de grupos, suporte, cópia de cursos e integrações no Moodle."
 pubDate: 2026-11-02
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [Moodle, plugins, avaliação, produtividade, gestão, suporte, integrações, IA, administração]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Esta edição reúne lançamentos da semana no diretório de plugins do Moodle, com opções para avaliação, produção de conteúdo, organização de turmas e rotinas de administração. A seleção abaixo considera usos pedagógicos e administrativos que podem ser avaliados conforme o contexto de cada instituição.
 

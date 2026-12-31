@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (9 a 15 de nov)"
 description: "Plugins para acessibilidade, relatórios, banco de questões, correção de tarefas, criação de cursos com IA e recursos educacionais abertos."
 pubDate: 2026-11-16
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [Moodle, plugins, acessibilidade, relatórios, banco de questões, correção, IA, OER]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Nesta semana, o diretório de plugins do Moodle recebeu novos lançamentos voltados a diferentes necessidades de professores, coordenadores e administradores. A seguir, estão opções que podem apoiar rotinas de acessibilidade, gestão, avaliação e organização de conteúdo.
 

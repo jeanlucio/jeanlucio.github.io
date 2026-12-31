@@ -22,6 +22,8 @@ SITE_REPO    = Path.home() / 'jeanlucio-github-io'
 BLOG_DIR     = SITE_REPO / 'src' / 'content' / 'blog'
 SOCIAL_DIR   = SITE_REPO / '.github' / 'social'
 SITE_URL     = 'https://jeanlucio.github.io'
+HERO_IMAGE   = '/images/destaques-semana-capa.jpg'
+HERO_ALT     = 'Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela'
 
 TOP_N        = 7   # Máximo de plugins destacados no post
 SUMMARY_MAX  = 220   # Caracteres do resumo de cada plugin enviados à IA
@@ -316,9 +318,11 @@ def write_draft(slug: str, parsed: dict, pub_date: datetime.date) -> Path:
         f'title: "{parsed["title"]}"\n'
         f'description: "{parsed["description"]}"\n'
         f'pubDate: {pub_date.isoformat()}\n'
+        f'heroImage: "{HERO_IMAGE}"\n'
         f'category: moodle\n'
         f'tags: [{tags_yaml}]\n'
         f'---\n\n'
+        f'![{HERO_ALT}]({HERO_IMAGE})\n\n'
     )
     path = BLOG_DIR / f'{slug}.md'
     path.write_text(frontmatter + parsed['body'] + '\n', encoding='utf-8')

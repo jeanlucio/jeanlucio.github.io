@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (31 ago a 6 set)"
 description: "Seleção de plugins gratuitos para retomada de curso, acessibilidade, organização de quizzes, importação de slides e mais."
 pubDate: 2026-09-07
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [moodle, plugins, educação, produtividade, acessibilidade, avaliação]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Nesta semana, o Moodle Plugin Directory ganhou diversos plugins. Esta seleção reúne alguns deles, com foco em produtividade, acessibilidade e apoio ao trabalho de professores, coordenadores e administradores.
 

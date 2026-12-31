@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (7 a 13 de dez)"
 description: "Uma seleção de plugins adicionados ao diretório do Moodle voltados para gestão de prazos, acessibilidade, métricas, integridade acadêmica e práticas de ensino."
 pubDate: 2026-12-14
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [moodle, plugins moodle, gestão educacional, acessibilidade, inteligência artificial, avaliação]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 O Moodle Plugin Directory recebeu diversas adições durante a semana de 7 a 13 de dezembro, contemplando recursos para suporte a estudantes, administração e metodologias pedagógicas. A seguir estão algumas dessas novidades e suas respectivas aplicações no ambiente virtual.
 

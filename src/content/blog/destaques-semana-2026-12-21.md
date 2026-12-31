@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (14 a 20 de dez)"
 description: "Seleção de plugins lançados esta semana que trazem recursos de análise, IA, lembretes, colaboração, gestão de configurações e saúde do site."
 pubDate: 2026-12-21
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [Moodle, plugins, educação, administração, IA, analytics, colaboração, desempenho]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Nesta semana foram publicados diversos plugins no Moodle Marketplace. A seguir, apresentamos alguns que podem ser relevantes para docentes, coordenadores e administradores.
 

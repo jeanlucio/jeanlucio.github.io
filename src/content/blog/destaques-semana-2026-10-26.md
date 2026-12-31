@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (19 a 25 de out)"
 description: "Plugins para acompanhamento pedagógico, qualidade de cursos, bem-estar discente, suporte técnico e avaliação com vídeo."
 pubDate: 2026-10-26
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [Moodle, plugins, educação, pedagogia, gestão acadêmica, suporte técnico, avaliação]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 O diretório de plugins do Moodle recebeu novos lançamentos nesta semana. A seguir, estão opções que podem interessar a professores, coordenadores e administradores em diferentes rotinas acadêmicas e técnicas.
 

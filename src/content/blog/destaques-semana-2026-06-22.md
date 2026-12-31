@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (15 a 21 de jun)"
 description: "Plugins que chegaram ao Moodle Plugin Directory nesta semana: notas de rodapé no TinyMCE, notificações de notas e mais."
 pubDate: 2026-06-22
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [Moodle, plugins, educação, novidades, tutoriais, produtividade, avaliação]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Toda semana o Moodle Plugin Directory recebe novos lançamentos. Confira os destaques desta semana para **professores, coordenadores e administradores de Moodle**.
 

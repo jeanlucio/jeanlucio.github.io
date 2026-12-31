@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (27 jul a 2 ago)"
 description: "Conheça sete plugins lançados no Moodle Directory, com funções para quizzes, administração e gestão de cursos."
 pubDate: 2026-08-03
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [moodle, plugins, quiz, administração, gestão, cohort, conclusão]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Nesta semana (27 de julho a 2 de agosto), o Moodle Plugin Directory recebeu novos plugins. Abaixo, uma seleção de sete deles que podem interessar a professores, coordenadores e administradores.
 

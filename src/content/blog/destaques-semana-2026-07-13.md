@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (6 a 12 de jul)"
 description: "Seis plugins para criar laboratórios, monitorar o sistema, organizar blocos, gerenciar LTI e autenticar via Nostr"
 pubDate: 2026-07-13
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [Moodle, plugins, administração, produtividade, LTI, autenticação]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Esta semana trago uma seleção de plugins que podem interessar desde quem gerencia a plataforma até quem organiza conteúdos pedagógicos. As novidades incluem soluções para criação em lote, monitoramento técnico, organização de blocos e ferramentas LTI, além de um método alternativo de login.
 

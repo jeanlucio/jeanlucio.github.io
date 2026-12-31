@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (13 a 19 de jul)"
 description: "Quatro plugins para tutoria com IA, restrição por nome de grupo e integração de chaves de API no Moodle."
 pubDate: 2026-07-20
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [moodle, plugins, tutoria ia, restrição acesso, api ia, educação]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Esta semana, o diretório de plugins do Moodle recebeu lançamentos que exploram diferentes abordagens para personalização do aprendizado e simplificação técnica. Entre os novos plugins, há opções voltadas para tutoria com inteligência artificial, controle de acesso por grupos e integração de serviços de IA. Abaixo, uma visão geral de quatro plugins que podem ser do interesse de professores, coordenadores e administradores.
 

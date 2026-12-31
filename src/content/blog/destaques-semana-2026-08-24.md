@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (17 a 23 de ago)"
 description: "Sete plugins recém-lançados que podem apoiar professores, coordenadores e administradores em atividades pedagógicas e de gestão."
 pubDate: 2026-08-24
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [moodle, plugins, avaliação, produtividade, personalização, análise, inteligência artificial]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Esta semana, o diretório de plugins do Moodle recebeu quinze novas extensões. Entre elas, há opções que podem interessar a professores, coordenadores e administradores que buscam aprimorar processos pedagógicos, de avaliação e de organização do ambiente virtual.
 

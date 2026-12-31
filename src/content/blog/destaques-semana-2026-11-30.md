@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (23 a 29 de nov)"
 description: "Plugins de IA, acessibilidade, produtividade, editor, atividades e relatórios lançados esta semana."
 pubDate: 2026-11-30
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [moodle, plugins, ia, acessibilidade, produtividade, editor, atividades, relatorios]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Nesta semana, o diretório de plugins do Moodle recebeu novas opções que abrangem assistentes de inteligência artificial, ajustes de usabilidade, ferramentas de relatório, manutenção de links, um editor moderno, uma atividade de diálogo com IA e um recurso para diagnosticar conclusão de cursos.
 

@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (29 jun a 5 jul)"
 description: "Novos plugins para transparência no uso de IA, gerenciamento de restrições de acesso, gamificação e comunicação."
 pubDate: 2026-07-06
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [moodle, plugins, educação, gamificação, IA, comunicação, novidades, administração]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Toda semana o Moodle Plugin Directory recebe novos lançamentos. Confira os destaques desta semana para **professores, coordenadores e administradores de Moodle**.
 

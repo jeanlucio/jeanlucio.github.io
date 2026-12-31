@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (28 set a 4 out)"
 description: "Uma seleção de novos plugins adicionados ao diretório oficial do Moodle com foco em gestão, acessibilidade, criação de conteúdo e avaliação."
 pubDate: 2026-10-05
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [Moodle, Plugins Moodle, Gestão Educacional, Acessibilidade, Design Instrucional, Avaliação]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 O diretório oficial do Moodle recebeu novas extensões voltadas para o suporte a estudantes, a automação de processos administrativos e o desenvolvimento de materiais didáticos. A seguir estão algumas dessas ferramentas registradas ao longo da semana.
 

@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (12 a 18 de out)"
 description: "Novos recursos no Moodle Directory para acompanhamento de alunos, acessibilidade, banco de questões, avaliações orais e suporte técnico."
 pubDate: 2026-10-19
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [Moodle, Plugins, Gestão de Cursos, Avaliação, Acessibilidade, Administração Moodle]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Confira uma seleção de extensões registradas recentemente no diretório oficial de plugins do Moodle durante a semana de 12 a 18 de outubro.
 

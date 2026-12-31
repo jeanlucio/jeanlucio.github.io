@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (30 nov a 6 dez)"
 description: "Seleção de plugins para sala de aula, gestão de cursos, IA, conformidade e privacidade lançados esta semana."
 pubDate: 2026-12-07
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [moodle, plugins, ensino, administração, pedagogia, ia, privacidade]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Nesta semana, o diretório de plugins do Moodle recebeu novos módulos e ferramentas voltados à dinâmica de sala de aula, automação administrativa, inteligência artificial e proteção de dados. A seguir, apresentamos uma seleção com diferentes perfis de uso para professores, coordenadores e administradores.
 

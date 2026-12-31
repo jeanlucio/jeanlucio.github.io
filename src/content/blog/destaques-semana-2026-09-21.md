@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (14 a 20 de set)"
 description: "Seleção de plugins lançados no Moodle para avaliação, revisão de textos, IA, competências, integridade acadêmica e interface."
 pubDate: 2026-09-21
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [Moodle, plugins, inteligência artificial, avaliação, competências, produtividade, temas]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Esta semana o diretório de plugins do Moodle recebeu novos lançamentos voltados a diferentes rotinas de ensino, avaliação e administração. A seguir, apresentamos alguns deles e o que cada um oferece.
 

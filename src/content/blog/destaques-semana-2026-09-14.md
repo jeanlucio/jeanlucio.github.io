@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (7 a 13 de set)"
 description: "Plugins Moodle para comunicação de problemas, importação de PowerPoint, diálogos ramificados, tags em questões, liberação de seções, correção e modelos de curso"
 pubDate: 2026-09-14
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [Moodle, plugins, educação, produtividade, pedagogia, administração, avaliação]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 O diretório de plugins do Moodle recebeu novos componentes nesta semana. A seleção abaixo reúne opções ligadas a comunicação, organização, automação pedagógica e rotinas administrativas.
 

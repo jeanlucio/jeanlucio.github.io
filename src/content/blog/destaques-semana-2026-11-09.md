@@ -2,9 +2,12 @@
 title: "Destaques da semana — novos plugins no Moodle (2 a 8 de nov)"
 description: "Plugins lançados no Moodle Plugin Directory com foco em feedback, gestão pedagógica, produtividade e administração."
 pubDate: 2026-11-09
+heroImage: "/images/destaques-semana-capa.jpg"
 category: moodle
 tags: [Moodle, plugins, educação, feedback, gestão pedagógica, produtividade, administração]
 ---
+
+![Ilustração dos destaques da semana: computador exibindo um painel de ambiente virtual de aprendizagem, capelo de formatura apoiado no monitor e calendário de mesa estilizado com destaque em estrela](/images/destaques-semana-capa.jpg)
 
 Nesta semana, o Moodle Plugin Directory recebeu novos plugins com propostas variadas para o dia a dia de professores, coordenadores e administradores. A seguir, destacamos alguns lançamentos que podem ser úteis em diferentes contextos educacionais.
 
